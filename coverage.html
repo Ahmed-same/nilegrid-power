@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage — NileGrid Power</title>
+<meta name="description" content="Where NileGrid Power operates: 21 governorates, six regions, 186 substations and the reliability figures for each area, plus the areas we are building into next.">
+<meta name="theme-color" content="#0d2b2c">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <div class="bg__blob bg__blob--1"></div>
+  <div class="bg__blob bg__blob--2"></div>
+  <div class="bg__blob bg__blob--3"></div>
+  <svg class="bg__wave" viewBox="0 0 1440 220" preserveAspectRatio="none">
+    <path d="M0 150 C 180 110, 360 190, 540 150 S 900 90, 1080 140 S 1360 180, 1600 130" fill="none" stroke="rgba(123,167,155,.35)" stroke-width="1.4"/>
+    <path d="M0 170 C 200 130, 380 210, 560 168 S 920 108, 1100 158 S 1380 198, 1600 150" fill="none" stroke="rgba(192,127,54,.22)" stroke-width="1.2"/>
+  </svg>
+  <div class="bg__grain"></div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="NileGrid Power home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.2" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".3"/>
+        <path d="M22.9 7.8 12.6 22.6h5.9L16.4 32.2 27.4 17.1h-6.1z" fill="currentColor"/>
+      </svg>
+      <span class="brand__text"><span class="brand__name">NileGrid</span><span class="brand__sub">Power</span></span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="coverage.html" aria-current="page">Coverage</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header__cta">
+      <span class="header__phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4h2.2c.7 0 1.3.5 1.5 1.2l.7 3c.1.6-.1 1.2-.6 1.5l-1.4.9a12 12 0 0 0 5.5 5.5l.9-1.4c.3-.5.9-.7 1.5-.6l3 .7c.7.2 1.2.8 1.2 1.5v2.2c0 .8-.7 1.5-1.5 1.5C10.6 20 4 13.4 4 5.5Z"/></svg>
+        16888
+      </span>
+      <a class="btn btn--sm" href="contact.html#report">Report an outage</a>
+    </div>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Coverage</div>
+      <div class="reveal">
+        <span class="eyebrow">Coverage</span>
+        <h1>Twenty-one governorates, one connected network.</h1>
+        <p class="lead">
+          From the Mediterranean coast to the Sudanese border, our lines reach 3.1 million
+          customers. Below is where we operate, how reliable each region is, and where the
+          network is going next.
+        </p>
+      </div>
+      <figure class="page-hero__media reveal" style="--d:100ms">
+        <img src="assets/img/cairo-night.jpg" alt="Cairo apartment blocks lit along the Nile at night" width="1600" height="800" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="coverage">
+        <div class="map-card reveal">
+          <h3>National network schematic</h3>
+          <p>Main transmission corridors, regional hubs and the two corridors under construction.</p>
+          <svg class="map-svg" viewBox="0 0 400 430" role="img" aria-label="Schematic map of the NileGrid network from Alexandria to Aswan">
+            <path class="link" d="M150 70 L200 150"/>
+            <path class="link" d="M200 150 L190 240"/>
+            <path class="link" d="M190 240 L170 330"/>
+            <path class="link" d="M170 330 L150 390"/>
+            <path class="link" d="M200 150 L280 130"/>
+            <path class="link" d="M200 150 L110 140"/>
+            <path class="link" d="M190 240 L275 245"/>
+            <path class="link" d="M275 245 L320 320"/>
+            <path class="link" d="M110 140 L80 90"/>
+            <path class="link" d="M280 130 L340 90"/>
+            <path class="link" d="M150 390 L225 400" style="stroke:rgba(231,201,160,.75)"/>
+            <path class="link" d="M275 245 L345 250" style="stroke:rgba(231,201,160,.75)"/>
+            <circle class="node node--hub" cx="200" cy="150" r="6"/>
+            <circle class="node" cx="150" cy="70" r="4"/>
+            <circle class="node" cx="190" cy="240" r="4"/>
+            <circle class="node" cx="170" cy="330" r="4"/>
+            <circle class="node" cx="150" cy="390" r="3.4"/>
+            <circle class="node" cx="280" cy="130" r="4"/>
+            <circle class="node" cx="110" cy="140" r="4"/>
+            <circle class="node" cx="275" cy="245" r="4"/>
+            <circle class="node" cx="320" cy="320" r="3.4"/>
+            <circle class="node" cx="80" cy="90" r="3.4"/>
+            <circle class="node" cx="340" cy="90" r="3.4"/>
+            <circle cx="225" cy="400" r="3.4" fill="none" stroke="#e7c9a0" stroke-width="1.2"/>
+            <circle cx="345" cy="250" r="3.4" fill="none" stroke="#e7c9a0" stroke-width="1.2"/>
+            <text class="label" x="150" y="56" text-anchor="middle">Alexandria</text>
+            <text class="label" x="211" y="145">Cairo hub</text>
+            <text class="label" x="110" y="128" text-anchor="end">Delta</text>
+            <text class="label" x="292" y="126">Ismailia</text>
+            <text class="label" x="190" y="232" text-anchor="end">Beni Suef</text>
+            <text class="label" x="288" y="242">Hurghada</text>
+            <text class="label" x="170" y="322" text-anchor="end">Luxor</text>
+            <text class="label" x="150" y="406" text-anchor="middle">Aswan</text>
+            <text class="label" x="232" y="412">New Valley</text>
+            <text class="label" x="352" y="254" text-anchor="end">Red Sea</text>
+          </svg>
+          <div class="map-legend">
+            <span><i class="hub"></i> National hub</span>
+            <span><i></i> Regional substation</span>
+            <span><i style="background:transparent;border:1px solid rgba(231,201,160,.8)"></i> Under construction</span>
+          </div>
+        </div>
+
+        <div class="reveal" style="--d:120ms">
+          <span class="eyebrow">Regions</span>
+          <h2>Six regions, measured separately.</h2>
+          <p class="lead">
+            Reliability is reported per region, because a city substation and a desert line face
+            different problems. Averaging them together would hide both.
+          </p>
+          <div class="region-list" style="margin-top:24px">
+            <div class="region">
+              <div class="region__name">Greater Cairo &amp; Giza</div>
+              <div class="region__num">1.4 M</div>
+              <div class="region__meta">Customers · 61 substations · 214 min lost per customer per year</div>
+            </div>
+            <div class="region">
+              <div class="region__name">Alexandria &amp; the coast</div>
+              <div class="region__num">410 K</div>
+              <div class="region__meta">Customers · 22 substations · 188 min lost per customer per year</div>
+            </div>
+            <div class="region">
+              <div class="region__name">Delta</div>
+              <div class="region__num">570 K</div>
+              <div class="region__meta">Customers · 26 substations · 261 min lost per customer per year</div>
+            </div>
+            <div class="region">
+              <div class="region__name">Canal &amp; Sinai</div>
+              <div class="region__num">210 K</div>
+              <div class="region__meta">Customers · 18 substations · 302 min lost per customer per year</div>
+            </div>
+            <div class="region">
+              <div class="region__name">Upper Egypt</div>
+              <div class="region__num">720 K</div>
+              <div class="region__meta">Customers · 55 substations · 288 min lost per customer per year</div>
+            </div>
+            <div class="region">
+              <div class="region__name">Red Sea &amp; New Valley</div>
+              <div class="region__num">26 K</div>
+              <div class="region__meta">Customers · 4 substations · 411 min lost per customer per year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">By governorate</span>
+        <h2>Where the meters are.</h2>
+        <p class="lead">Customer counts as of the last quarterly report, rounded to the nearest thousand.</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th>Governorate</th><th>Region</th><th>Customers</th><th>Substations</th><th>Average restoration</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Cairo</strong></td><td>Greater Cairo</td><td>860,000</td><td>38</td><td>48 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Giza</strong></td><td>Greater Cairo</td><td>540,000</td><td>23</td><td>51 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Qalyubia</strong></td><td>Greater Cairo</td><td>310,000</td><td>14</td><td>57 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Alexandria</strong></td><td>Alexandria</td><td>410,000</td><td>22</td><td>44 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Beheira</strong></td><td>Delta</td><td>180,000</td><td>9</td><td>1 h 12 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Dakahlia</strong></td><td>Delta</td><td>165,000</td><td>8</td><td>1 h 05 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Gharbia</strong></td><td>Delta</td><td>140,000</td><td>6</td><td>1 h 09 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Sharqia</strong></td><td>Delta</td><td>85,000</td><td>3</td><td>1 h 22 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Ismailia</strong></td><td>Canal</td><td>72,000</td><td>6</td><td>1 h 18 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Suez</strong></td><td>Canal</td><td>68,000</td><td>5</td><td>1 h 14 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>South Sinai</strong></td><td>Canal</td><td>70,000</td><td>7</td><td>1 h 46 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Beni Suef</strong></td><td>Upper Egypt</td><td>150,000</td><td>11</td><td>1 h 24 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Minya</strong></td><td>Upper Egypt</td><td>165,000</td><td>12</td><td>1 h 31 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Asyut</strong></td><td>Upper Egypt</td><td>145,000</td><td>10</td><td>1 h 27 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Sohag</strong></td><td>Upper Egypt</td><td>132,000</td><td>9</td><td>1 h 22 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Qena</strong></td><td>Upper Egypt</td><td>88,000</td><td>7</td><td>1 h 38 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Luxor</strong></td><td>Upper Egypt</td><td>40,000</td><td>6</td><td>1 h 19 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Aswan</strong></td><td>Upper Egypt</td><td>46,000</td><td>8</td><td>1 h 33 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Red Sea</strong></td><td>Red Sea</td><td>18,000</td><td>3</td><td>2 h 41 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>New Valley</strong></td><td>Red Sea</td><td>8,000</td><td>1</td><td>3 h 05 min</td><td><span class="pill pill--live">Active</span></td></tr>
+            <tr><td><strong>Matrouh</strong></td><td>Alexandria</td><td>32,000</td><td>4</td><td>2 h 12 min</td><td><span class="pill pill--build">Expanding</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">Expansion</span>
+          <h2>Where the lines are going next.</h2>
+          <p>
+            Two corridors are under construction. Both exist for the same reason: solar and
+            wind resources sit far from the cities that need them, and the transmission has to
+            arrive before the generation does.
+          </p>
+          <ul class="checklist">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              <span><strong>New Valley link:</strong> 220 km of 220 kV line to connect 300 MW of solar with storage, due Q2 2027.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              <span><strong>Red Sea coastal link, phase 2:</strong> a second feed for Hurghada and the southern resorts, due Q4 2027.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              <span><strong>Matrouh reinforcement:</strong> conversion of the coastal feeder to 66 kV, in design.</span>
+            </li>
+          </ul>
+          <a class="text-link" href="projects.html">See the project list</a>
+        </div>
+        <div class="split__media reveal" style="--d:120ms">
+          <img src="assets/img/cairo-dusk.jpg" alt="Cairo at dusk with the river and city lights" width="1600" height="900" loading="lazy">
+          <div class="split__caption">Greater Cairo carries 45% of total demand on our network.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="container">
+      <div class="grid-2" style="align-items:center">
+        <div class="reveal">
+          <span class="eyebrow">Planned works</span>
+          <h2>If we are switching your area off, you will know first.</h2>
+          <p>
+            Maintenance that requires an interruption is scheduled on weekdays between 9 am and
+            2 pm, never on Fridays, and announced at least 48 hours ahead by SMS and on the
+            customer app. Emergency work is the exception, and it is always explained afterwards.
+          </p>
+        </div>
+        <div class="reveal" style="--d:100ms">
+          <div class="table-wrap" style="background:rgba(255,253,248,.06);border-color:rgba(255,255,255,.16)">
+            <table style="color:#eef2ee">
+              <thead><tr><th style="color:rgba(238,242,238,.7);background:transparent;border-color:rgba(255,255,255,.12)">Area</th><th style="color:rgba(238,242,238,.7);background:transparent;border-color:rgba(255,255,255,.12)">Work</th><th style="color:rgba(238,242,238,.7);background:transparent;border-color:rgba(255,255,255,.12)">Window</th></tr></thead>
+              <tbody>
+                <tr><td style="border-color:rgba(255,255,255,.12)">Nasr City, blocks 7–11</td><td style="border-color:rgba(255,255,255,.12)">Transformer replacement</td><td style="border-color:rgba(255,255,255,.12)">Tue 10:00 – 13:00</td></tr>
+                <tr><td style="border-color:rgba(255,255,255,.12)">Dokki, south of Tahrir St</td><td style="border-color:rgba(255,255,255,.12)">Cable joint repair</td><td style="border-color:rgba(255,255,255,.12)">Wed 09:30 – 12:30</td></tr>
+                <tr><td style="border-color:rgba(255,255,255,.12)">Mansoura, El Gomhoria</td><td style="border-color:rgba(255,255,255,.12)">Feeder upgrade</td><td style="border-color:rgba(255,255,255,.12)">Thu 09:00 – 14:00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small" style="margin-top:14px;color:rgba(238,242,238,.6)">Example schedule from the current week. Live notices go out by SMS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>Not sure whether we cover your address?</h2>
+          <p>Send us the address and we will tell you which substation feeds it and what capacity is available.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--light" href="contact.html">Check my address</a>
+          <a class="btn btn--ghost" href="tel:16888">Call 16888</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.2" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".3"/>
+            <path d="M22.9 7.8 12.6 22.6h5.9L16.4 32.2 27.4 17.1h-6.1z" fill="currentColor"/>
+          </svg>
+          <span class="brand__text"><span class="brand__name">NileGrid</span><span class="brand__sub">Power</span></span>
+        </a>
+        <p>Electricity generation, transmission and distribution across Egypt. Head office: 14 El Nasr Street, Nasr City, Cairo.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About us</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="coverage.html">Coverage</a></li>
+          <li><a href="about.html#careers">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer__links">
+          <li><a href="services.html#generation">Generation</a></li>
+          <li><a href="services.html#networks">Networks</a></li>
+          <li><a href="services.html#services">Energy services</a></li>
+          <li><a href="services.html#industrial">Industrial supply</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer__links">
+          <li><a href="tel:16888">Hotline: 16888</a></li>
+          <li><a href="mailto:hello@nilegrid.com.eg">hello@nilegrid.com.eg</a></li>
+          <li><a href="contact.html#report">Report an outage</a></li>
+          <li><a href="contact.html">Find a service point</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> NileGrid Power. All rights reserved.</span>
+      <span class="footer__credit">Design and build by <a href="https://ahmed-same.github.io/" rel="noopener">Ahmed Sameh</a></span>
+    </div>
+    <p class="footer__demo">NileGrid Power is a fictional company, created as a front-end design portfolio project. Names, figures and projects are illustrative.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
